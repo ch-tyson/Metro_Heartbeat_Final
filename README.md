@@ -40,23 +40,18 @@ The installation combines live API data from WMATA with particle physics simulat
 ```
 Metro_Heartbeat_Final/
 ├── 01_Project_Build/
-│   └── Metro_Heartbeat.toe (main TouchDesigner project file)
+│   └── mta_viz.toe (main TouchDesigner project file)
 ├── 02_Source_Files/
-│   ├── custom_shaders/ (GLSL shader code)
-│   ├── python_extensions/ (API polling scripts)
-│   └── assets/ (texture files, reference images)
+│   └── assets/ (fonts, logs)
 ├── 03_Documentation/
-│   ├── photos/ (installation and detail shots)
-│   ├── videos/ (screen recordings, walkthroughs)
-│   └── diagrams/ (system architecture diagrams)
+│   ├── final_still.jpg
+│   ├── final_video.mp4
 ├── 04_Process/
-│   ├── early_prototypes/
-│   ├── user_testing_notes/
-│   └── iteration_screenshots/
+│   ├── mta_viz(early stage).toe/
+│   ├── mta_viz(mid stage).toe/
+│   ├── mta_viz(late stage).toe/
 ├── 05_Presentation_Materials/
 │   ├── poster.pdf
-│   ├── one_sheet.pdf
-│   └── qr_code_documentation.png
 ├── 06_Setup_Instructions/
 │   └── installation_guide.md
 ├── 07_Artist_Statement/
